@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the VADE manuscript. The manuscript is currently a research draft; update this citation metadata when a versioned public release or DOI is available."
+title: "VADE: Auditing the Evidence Behind Agent Benchmark Rankings"
+authors:
+  - family-names: Gupta
+    given-names: Shailja
+  - family-names: Cho
+    given-names: Nami
+type: software

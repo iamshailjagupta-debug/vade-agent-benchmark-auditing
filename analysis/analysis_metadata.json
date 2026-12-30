@@ -1,0 +1,13 @@
+{
+  "input_file": "outputs/reconstructed_simulation_runs.csv",
+  "input_rows": 144000,
+  "paired_condition_rows": 96,
+  "bootstrap_repetitions": 5000,
+  "bootstrap_seed": 20261219,
+  "condition_level_rows": 96,
+  "masking_interaction_rows": 24,
+  "margin_interaction_rows": 24,
+  "candidate_interaction_rows": 24,
+  "terminal_status_policy_mismatches": 0,
+  "warning": "Exploratory percentile bootstrap intervals; no multiplicity adjustment; conditional on synthetic aggregate inputs."
+}

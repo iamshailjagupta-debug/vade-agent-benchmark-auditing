@@ -1,0 +1,16 @@
+VADE corrected simulation output validation: PASS
+Policy-run records: 144,000
+Summary groups: 144
+Paired comparison groups: 96
+Bootstrap repetitions per paired comparison: 5,000
+Resolvable oracle lower-bound rows: 120,000
+Open-unresolvable rows (oracle not applicable): 24,000
+Maximum negative oracle gaps: 0
+Mask/priority seed records: 8,000
+Missing cells in run records: 0
+Duplicate run keys: 0
+Benchmarks: AgentDojo, AppWorld, MiniWoB++, tau3-bench retail
+Policies: shared_leader, tightest_pair, uniform
+All four benchmarks contain three candidate choices: PASS
+Every candidate/mask/margin condition has exactly three policy runs: PASS
+Seed manifest run count matches records: PASS

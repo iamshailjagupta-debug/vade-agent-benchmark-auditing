@@ -1,0 +1,13 @@
+benchmark,model,evidence_pass_P,evidence_fail_F,unknown_U,native_success_percent,provenance
+AgentDojo,OpenAI GPT-5.4,59,26,15,72,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 72%
+AgentDojo,Claude 4.7,71,8,21,93,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 93%
+AgentDojo,DeepSeek V4 Pro,61,25,14,77,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 77%
+AppWorld,OpenAI GPT-5.4,69,31,0,69,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 69%
+AppWorld,Claude 4.7,79,21,0,79,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 79%
+AppWorld,DeepSeek V4 Pro,72,28,0,72,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 72%
+tau3-bench retail,OpenAI GPT-5.4,67,33,0,72,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 72%
+tau3-bench retail,Claude 4.7,84,15,1,91,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 91%
+tau3-bench retail,DeepSeek V4 Pro,61,39,0,68,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 68%
+MiniWoB++,OpenAI GPT-5.4,38,62,0,39,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 39%
+MiniWoB++,Claude 4.7,41,59,0,42,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 42%
+MiniWoB++,DeepSeek V4 Pro,39,61,0,39,Gao & Zhou 2026 Table 2; evidence counts P/F/U; native score 39%

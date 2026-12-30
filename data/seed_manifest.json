@@ -1,0 +1,64 @@
+{
+  "experiment_name": "VADE corrected aggregate-consistent acquisition simulation",
+  "status": "new reconstruction; not original author code or original manuscript simulation",
+  "master_seed": 20261215,
+  "seed_generator": "NumPy SeedSequence + default_rng (PCG64)",
+  "numpy_version": "2.3.5",
+  "python_version": "3.13.5",
+  "benchmark_names": [
+    "AgentDojo",
+    "AppWorld",
+    "MiniWoB++",
+    "tau3-bench retail"
+  ],
+  "models_per_benchmark": 3,
+  "candidate_leaders": "all three models evaluated in turn",
+  "masking_mechanisms": [
+    "uniform",
+    "pass_weighted"
+  ],
+  "synthetic_masked_observed_records_per_model": 20,
+  "original_unknown_handling": "permanently unknown; never assigned truth and never revealable",
+  "pseudo_record_construction": "aggregate P/F labels randomly permuted across 100 slots; original U slots remain None; not task-level source records",
+  "margins": [
+    0.0,
+    0.05
+  ],
+  "policies": [
+    "uniform",
+    "tightest_pair",
+    "shared_leader"
+  ],
+  "policy_definitions": {
+    "uniform": "lowest pre-generated priority among all currently revealable synthetic masks",
+    "tightest_pair": "open rival with smallest lower gap (ties by rival name), then lowest priority among revealable candidate/rival records",
+    "shared_leader": "while at least two pairwise claims are open and candidate records remain revealable, select lowest-priority candidate record; otherwise use tightest actionable pair"
+  },
+  "common_random_numbers": "same masked records and same per-record priorities reused across all policies, candidate choices, and margins within each benchmark/masking/mask replicate",
+  "mask_seed_records": 8000,
+  "expected_policy_runs": 144000,
+  "actual_policy_runs": 144000,
+  "bootstrap_repetitions": 5000,
+  "bootstrap_intervals": "paired percentile Monte Carlo intervals over 1,000 mask replicates conditional on aggregate inputs; not population-generalization intervals",
+  "output_files": [
+    "reconstructed_simulation_runs.csv",
+    "reconstructed_summary.csv",
+    "paired_policy_comparisons.csv"
+  ],
+  "seed_records_file": "seed_records.csv",
+  "bootstrap_seed": 20261219,
+  "additional_interaction_analysis": "analysis/run_interaction_analysis.py; 5,000 bootstrap repetitions; seed 20261219",
+  "additional_analysis_files": [
+    "analysis/VADE_policy_interaction_analysis.md",
+    "analysis/condition_level_paired_estimates_5000.csv",
+    "analysis/overall_stratified_policy_effects.csv",
+    "analysis/policy_x_masking_interactions.csv",
+    "analysis/policy_x_margin_interactions.csv",
+    "analysis/policy_x_candidate_interactions.csv",
+    "analysis/candidate_heterogeneity_ranges.csv",
+    "analysis/condition_sign_summary.csv",
+    "analysis/analysis_metadata.json"
+  ],
+  "oracle_lower_bound": "ex-post, outcome-informed minimum reveal count to reach the same supported/excluded terminal classification; undefined for open_unresolvable; not an implementable policy",
+  "oracle_lower_bound_uncertainty": "normal Monte Carlo intervals over replicate-level means; common candidate/margin dependence preserved within mask replicates; two masking strata equally weighted"
+}

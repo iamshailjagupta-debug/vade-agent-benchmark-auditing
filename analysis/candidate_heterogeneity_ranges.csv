@@ -1,0 +1,33 @@
+benchmark,masking,margin,comparison,candidate_effect_range_checks,bootstrap_95ci_low,bootstrap_95ci_high,bootstrap_reps,interpretation
+AgentDojo,pass_weighted,0.0,shared_leader_minus_tightest_pair,0.0,0.0,0.0,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AgentDojo,pass_weighted,0.0,shared_leader_minus_uniform,0.0,0.0,0.0,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AgentDojo,pass_weighted,0.05,shared_leader_minus_tightest_pair,2.285,2.173,2.397,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AgentDojo,pass_weighted,0.05,shared_leader_minus_uniform,16.66,16.487,16.826025,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AgentDojo,uniform,0.0,shared_leader_minus_tightest_pair,0.0,0.0,0.0,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AgentDojo,uniform,0.0,shared_leader_minus_uniform,0.0,0.0,0.0,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AgentDojo,uniform,0.05,shared_leader_minus_tightest_pair,1.568,1.47,1.665,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AgentDojo,uniform,0.05,shared_leader_minus_uniform,17.316,17.156,17.473,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AppWorld,pass_weighted,0.0,shared_leader_minus_tightest_pair,11.838,11.483975,12.198,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AppWorld,pass_weighted,0.0,shared_leader_minus_uniform,14.443999999999999,14.098975,14.786025,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AppWorld,pass_weighted,0.05,shared_leader_minus_tightest_pair,17.314,16.938975,17.71305,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AppWorld,pass_weighted,0.05,shared_leader_minus_uniform,28.625,28.195925,29.057,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AppWorld,uniform,0.0,shared_leader_minus_tightest_pair,15.062,14.687975,15.429,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AppWorld,uniform,0.0,shared_leader_minus_uniform,13.979,13.635975,14.322024999999998,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AppWorld,uniform,0.05,shared_leader_minus_tightest_pair,12.773,12.379975,13.182024999999998,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+AppWorld,uniform,0.05,shared_leader_minus_uniform,16.797,16.219,17.347075,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+MiniWoB++,pass_weighted,0.0,shared_leader_minus_tightest_pair,3.1229999999999998,2.7969749999999998,3.4660249999999997,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+MiniWoB++,pass_weighted,0.0,shared_leader_minus_uniform,2.1659999999999995,1.7489749999999997,2.6830249999999993,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+MiniWoB++,pass_weighted,0.05,shared_leader_minus_tightest_pair,1.996,1.566,2.432,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+MiniWoB++,pass_weighted,0.05,shared_leader_minus_uniform,1.4769999999999994,1.0719750000000001,1.892025,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+MiniWoB++,uniform,0.0,shared_leader_minus_tightest_pair,7.436,6.966975,7.8950000000000005,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+MiniWoB++,uniform,0.0,shared_leader_minus_uniform,9.351999999999999,8.845,9.891024999999999,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+MiniWoB++,uniform,0.05,shared_leader_minus_tightest_pair,2.0220000000000002,1.4589750000000015,2.5930249999999995,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+MiniWoB++,uniform,0.05,shared_leader_minus_uniform,3.584999999999999,3.0999749999999997,4.1020749999999975,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+tau3-bench retail,pass_weighted,0.0,shared_leader_minus_tightest_pair,11.344,11.099,11.587024999999999,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+tau3-bench retail,pass_weighted,0.0,shared_leader_minus_uniform,12.233,11.985,12.475024999999999,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+tau3-bench retail,pass_weighted,0.05,shared_leader_minus_tightest_pair,1.727,1.533,1.9270499999999993,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+tau3-bench retail,pass_weighted,0.05,shared_leader_minus_uniform,10.578,10.313,10.844025,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+tau3-bench retail,uniform,0.0,shared_leader_minus_tightest_pair,7.498,7.236000000000001,7.768025000000001,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+tau3-bench retail,uniform,0.0,shared_leader_minus_uniform,8.022,7.761975,8.279024999999999,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+tau3-bench retail,uniform,0.05,shared_leader_minus_tightest_pair,3.878,3.612,4.150049999999999,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.
+tau3-bench retail,uniform,0.05,shared_leader_minus_uniform,11.426,11.168,11.690999999999999,5000,Range of candidate-specific mean policy effects; larger values indicate stronger candidate dependence.

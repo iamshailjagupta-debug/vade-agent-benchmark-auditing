@@ -1,0 +1,97 @@
+benchmark,masking,margin,candidate,comparison,n_paired_masks,mean_check_difference,median_check_difference,shared_leader_fewer_checks_rate,tie_rate,bootstrap_95ci_low,bootstrap_95ci_high,bootstrap_reps
+AgentDojo,pass_weighted,0.0,Claude 4.7,shared_leader_minus_uniform,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,pass_weighted,0.0,Claude 4.7,shared_leader_minus_tightest_pair,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,pass_weighted,0.0,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,pass_weighted,0.0,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,pass_weighted,0.0,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,pass_weighted,0.0,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,pass_weighted,0.05,Claude 4.7,shared_leader_minus_uniform,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,pass_weighted,0.05,Claude 4.7,shared_leader_minus_tightest_pair,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,pass_weighted,0.05,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-16.66,-17.0,1.0,0.0,-16.835,-16.486,5000
+AgentDojo,pass_weighted,0.05,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,1.541,1.0,0.001,0.284,1.445,1.6370249999999995,5000
+AgentDojo,pass_weighted,0.05,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,-15.098,-16.0,0.999,0.0,-15.305,-14.893,5000
+AgentDojo,pass_weighted,0.05,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,2.285,2.0,0.002,0.168,2.171,2.396,5000
+AgentDojo,uniform,0.0,Claude 4.7,shared_leader_minus_uniform,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,uniform,0.0,Claude 4.7,shared_leader_minus_tightest_pair,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,uniform,0.0,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,uniform,0.0,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,uniform,0.0,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,uniform,0.0,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,uniform,0.05,Claude 4.7,shared_leader_minus_uniform,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,uniform,0.05,Claude 4.7,shared_leader_minus_tightest_pair,1000,0.0,0.0,0.0,1.0,0.0,0.0,5000
+AgentDojo,uniform,0.05,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-17.316,-18.0,1.0,0.0,-17.466,-17.156,5000
+AgentDojo,uniform,0.05,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,1.105,1.0,0.03,0.371,1.02,1.191,5000
+AgentDojo,uniform,0.05,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,-15.944,-16.0,1.0,0.0,-16.124,-15.759,5000
+AgentDojo,uniform,0.05,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,1.568,1.0,0.024,0.255,1.473975,1.669,5000
+AppWorld,pass_weighted,0.0,Claude 4.7,shared_leader_minus_uniform,1000,-16.325,-15.0,1.0,0.0,-16.678,-15.993,5000
+AppWorld,pass_weighted,0.0,Claude 4.7,shared_leader_minus_tightest_pair,1000,-3.597,0.0,0.36,0.64,-3.981,-3.243,5000
+AppWorld,pass_weighted,0.0,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-6.508,-7.0,0.874,0.022,-6.823,-6.186,5000
+AppWorld,pass_weighted,0.0,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,6.195,6.0,0.0,0.015,6.015,6.384,5000
+AppWorld,pass_weighted,0.0,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,-1.881,-2.0,0.624,0.047,-2.194025,-1.5699750000000003,5000
+AppWorld,pass_weighted,0.0,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,8.241,8.0,0.0,0.003,8.059,8.429025,5000
+AppWorld,pass_weighted,0.05,Claude 4.7,shared_leader_minus_uniform,1000,-21.948,-20.0,1.0,0.0,-22.332,-21.571975,5000
+AppWorld,pass_weighted,0.05,Claude 4.7,shared_leader_minus_tightest_pair,1000,-5.162,0.0,0.48,0.52,-5.605,-4.736,5000
+AppWorld,pass_weighted,0.05,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,1.959,2.0,0.333,0.065,1.605,2.3150249999999994,5000
+AppWorld,pass_weighted,0.05,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,10.17,10.0,0.0,0.0,9.970975,10.375,5000
+AppWorld,pass_weighted,0.05,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,6.677,7.0,0.099,0.034,6.356975,6.996025,5000
+AppWorld,pass_weighted,0.05,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,12.152,12.0,0.001,0.002,11.944975,12.343025,5000
+AppWorld,uniform,0.0,Claude 4.7,shared_leader_minus_uniform,1000,-18.27,-18.0,1.0,0.0,-18.591,-17.967,5000
+AppWorld,uniform,0.0,Claude 4.7,shared_leader_minus_tightest_pair,1000,-9.12,-9.0,0.816,0.182,-9.556025,-8.701,5000
+AppWorld,uniform,0.0,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-8.058,-8.0,0.926,0.026,-8.358,-7.747975,5000
+AppWorld,uniform,0.0,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,4.703,4.0,0.015,0.031,4.532,4.877,5000
+AppWorld,uniform,0.0,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,-4.291,-5.0,0.759,0.046,-4.609,-3.964975,5000
+AppWorld,uniform,0.0,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,5.942,6.0,0.02,0.014,5.746,6.139,5000
+AppWorld,uniform,0.05,Claude 4.7,shared_leader_minus_uniform,1000,-15.531,-16.0,0.998,0.002,-15.88,-15.172,5000
+AppWorld,uniform,0.05,Claude 4.7,shared_leader_minus_tightest_pair,1000,-5.247,-5.0,0.836,0.121,-5.524,-4.959950000000001,5000
+AppWorld,uniform,0.05,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-0.674,-1.0,0.523,0.066,-1.017,-0.312,5000
+AppWorld,uniform,0.05,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,7.526,7.0,0.006,0.006,7.318,7.732,5000
+AppWorld,uniform,0.05,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,1.266,1.0,0.369,0.077,0.926975,1.59,5000
+AppWorld,uniform,0.05,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,7.116,7.0,0.028,0.023,6.883975,7.349025,5000
+MiniWoB++,pass_weighted,0.0,Claude 4.7,shared_leader_minus_uniform,1000,-6.729,-6.0,0.954,0.024,-7.01605,-6.454,5000
+MiniWoB++,pass_weighted,0.0,Claude 4.7,shared_leader_minus_tightest_pair,1000,-3.018,-2.0,0.725,0.152,-3.241,-2.793,5000
+MiniWoB++,pass_weighted,0.0,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-8.683,-8.0,0.934,0.024,-9.017,-8.335975000000001,5000
+MiniWoB++,pass_weighted,0.0,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,0.105,1.0,0.264,0.167,-0.1240749999999999,0.3360499999999993,5000
+MiniWoB++,pass_weighted,0.0,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,-6.517,-6.0,0.838,0.041,-6.895025,-6.137,5000
+MiniWoB++,pass_weighted,0.0,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,-0.106,1.0,0.326,0.121,-0.385,0.17,5000
+MiniWoB++,pass_weighted,0.05,Claude 4.7,shared_leader_minus_uniform,1000,-4.36,-4.0,0.72,0.066,-4.746025,-3.994,5000
+MiniWoB++,pass_weighted,0.05,Claude 4.7,shared_leader_minus_tightest_pair,1000,-0.715,0.0,0.405,0.096,-1.018,-0.4169750000000004,5000
+MiniWoB++,pass_weighted,0.05,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-5.837,-6.0,0.814,0.041,-6.196025,-5.475975,5000
+MiniWoB++,pass_weighted,0.05,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,1.281,2.0,0.315,0.055,0.963,1.5970249999999997,5000
+MiniWoB++,pass_weighted,0.05,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,-4.942,-5.0,0.778,0.038,-5.32305,-4.563975,5000
+MiniWoB++,pass_weighted,0.05,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,0.236,1.0,0.391,0.067,-0.138025,0.614,5000
+MiniWoB++,uniform,0.0,Claude 4.7,shared_leader_minus_uniform,1000,-1.864,-2.0,0.695,0.139,-2.016025,-1.717,5000
+MiniWoB++,uniform,0.0,Claude 4.7,shared_leader_minus_tightest_pair,1000,0.059,0.0,0.318,0.263,-0.0610249999999999,0.18,5000
+MiniWoB++,uniform,0.0,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-10.267,-9.0,0.948,0.016,-10.713,-9.833,5000
+MiniWoB++,uniform,0.0,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,-4.903,-3.0,0.695,0.122,-5.288,-4.521,5000
+MiniWoB++,uniform,0.0,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,-11.216,-10.0,0.947,0.017,-11.695,-10.758,5000
+MiniWoB++,uniform,0.0,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,-7.377,-6.0,0.807,0.072,-7.81205,-6.946950000000001,5000
+MiniWoB++,uniform,0.05,Claude 4.7,shared_leader_minus_uniform,1000,-11.284,-10.0,0.942,0.025,-11.754025,-10.802,5000
+MiniWoB++,uniform,0.05,Claude 4.7,shared_leader_minus_tightest_pair,1000,-8.888,-8.0,0.855,0.054,-9.356,-8.421975000000002,5000
+MiniWoB++,uniform,0.05,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-14.869,-15.0,0.985,0.009,-15.253,-14.481,5000
+MiniWoB++,uniform,0.05,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,-9.916,-10.0,0.911,0.028,-10.334025,-9.498975000000002,5000
+MiniWoB++,uniform,0.05,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,-14.602,-15.0,0.99,0.004,-14.956,-14.256,5000
+MiniWoB++,uniform,0.05,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,-10.91,-11.0,0.936,0.022,-11.305025,-10.514,5000
+tau3-bench retail,pass_weighted,0.0,Claude 4.7,shared_leader_minus_uniform,1000,-5.262,-5.0,0.967,0.033,-5.44605,-5.081,5000
+tau3-bench retail,pass_weighted,0.0,Claude 4.7,shared_leader_minus_tightest_pair,1000,-0.107,0.0,0.03,0.97,-0.158,-0.0629750000000003,5000
+tau3-bench retail,pass_weighted,0.0,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,0.378,0.0,0.08,0.768,0.271,0.485,5000
+tau3-bench retail,pass_weighted,0.0,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,0.78,0.0,0.004,0.787,0.663,0.905,5000
+tau3-bench retail,pass_weighted,0.0,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,6.971,7.0,0.087,0.039,6.639975,7.306025,5000
+tau3-bench retail,pass_weighted,0.0,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,11.237,12.0,0.001,0.01,11.007,11.467,5000
+tau3-bench retail,pass_weighted,0.05,Claude 4.7,shared_leader_minus_uniform,1000,-9.776,-10.0,1.0,0.0,-9.992025000000002,-9.562,5000
+tau3-bench retail,pass_weighted,0.05,Claude 4.7,shared_leader_minus_tightest_pair,1000,-0.403,0.0,0.046,0.954,-0.534025,-0.283,5000
+tau3-bench retail,pass_weighted,0.05,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-0.004,0.0,0.002,0.998,-0.012,0.0,5000
+tau3-bench retail,pass_weighted,0.05,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,0.001,0.0,0.0,0.999,0.0,0.003,5000
+tau3-bench retail,pass_weighted,0.05,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,0.802,0.0,0.078,0.69,0.659,0.953,5000
+tau3-bench retail,pass_weighted,0.05,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,1.324,0.0,0.005,0.702,1.169,1.483,5000
+tau3-bench retail,uniform,0.0,Claude 4.7,shared_leader_minus_uniform,1000,-6.531,-6.0,0.992,0.008,-6.723,-6.344,5000
+tau3-bench retail,uniform,0.0,Claude 4.7,shared_leader_minus_tightest_pair,1000,-0.58,0.0,0.121,0.879,-0.6980249999999999,-0.469,5000
+tau3-bench retail,uniform,0.0,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-0.149,0.0,0.306,0.431,-0.294025,-0.005,5000
+tau3-bench retail,uniform,0.0,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,1.328,0.0,0.047,0.495,1.203,1.4540249999999997,5000
+tau3-bench retail,uniform,0.0,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,1.491,1.0,0.351,0.086,1.173975,1.816,5000
+tau3-bench retail,uniform,0.0,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,6.918,7.0,0.023,0.03,6.685,7.149025,5000
+tau3-bench retail,uniform,0.05,Claude 4.7,shared_leader_minus_uniform,1000,-11.189,-11.0,1.0,0.0,-11.409,-10.956975000000002,5000
+tau3-bench retail,uniform,0.05,Claude 4.7,shared_leader_minus_tightest_pair,1000,-2.054,0.0,0.304,0.696,-2.297,-1.811,5000
+tau3-bench retail,uniform,0.05,DeepSeek V4 Pro,shared_leader_minus_uniform,1000,-0.023,0.0,0.019,0.971,-0.046,-0.003,5000
+tau3-bench retail,uniform,0.05,DeepSeek V4 Pro,shared_leader_minus_tightest_pair,1000,0.023,0.0,0.002,0.982,0.01,0.038,5000
+tau3-bench retail,uniform,0.05,OpenAI GPT-5.4,shared_leader_minus_uniform,1000,0.237,0.0,0.257,0.411,0.069975,0.406,5000
+tau3-bench retail,uniform,0.05,OpenAI GPT-5.4,shared_leader_minus_tightest_pair,1000,1.824,0.0,0.041,0.462,1.671,1.986025,5000
